@@ -21,7 +21,4 @@ def generate_answer(prompt: str):
 
     result = response.json()
 
-    print(result["response"])
-
-
-generate_answer("What is Python?")
+    return result["response"]
